@@ -311,7 +311,7 @@ class ProductionList:
             # note: use this to check, because self.prod_weights is not initialized
             if prod not in self.prod_weights:
                 continue
-            (weight_pe, weight_ppie) = self.prod_weights[prod]
+            weight_pe, weight_ppie = self.prod_weights[prod]
             new_weight_pe = weight_pe
             new_weight_ppie = weight_ppie
 
@@ -330,7 +330,7 @@ class ProductionList:
         total_weight_ppie = sum([pair[1] for pair in all_weight_pairs])
 
         for prod in self.prod_weights:
-            (weight_pe, weight_ppie) = self.prod_weights[prod]
+            weight_pe, weight_ppie = self.prod_weights[prod]
             p_pe = weight_pe / total_weight_pe
             p_ppie = weight_ppie / total_weight_ppie
 
